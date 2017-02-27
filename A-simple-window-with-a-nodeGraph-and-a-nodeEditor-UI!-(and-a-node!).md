@@ -1,5 +1,4 @@
-`
-import Gaffer
+`import Gaffer
 import GafferUI
 
 script = Gaffer.ScriptNode()
@@ -25,8 +24,4 @@ graph.getLayout().layoutNodes(graph)
 window._qtWidget().resize( 1200, 800 )
 window.setVisible(True)
 
-GafferUI.EventLoop.mainEventLoop().start()
-
-
-
-`
+GafferUI.EventLoop.mainEventLoop().start()`
